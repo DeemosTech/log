@@ -1,5 +1,10 @@
 # **What's New**
 
+**2026-11-29**
+ - **Seedream Models (Image Generation)**: Added support for Seedream 5.5 and Seedream 5.0 Flash.
+ - **Gen-1.5 Retirement**: Added a farewell page and a retirement notice for Gen-1.5.
+ - **Generation Presets**: Added new generation presets and support for adjusting material parameters.
+
 **2026-11-19**
  - **3D Printing Workspace**: Improved structure editing and added slot editing.
  - **Black Friday Promo**: Launched the Black Friday promotion.
