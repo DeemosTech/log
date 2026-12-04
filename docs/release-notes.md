@@ -1,5 +1,10 @@
 # **What's New**
 
+**2026-12-04**
+ - **Social Sign-In**: Added support for signing in with Twitter, Discord, and Facebook.
+ - **Multi-Factor Authentication (MFA)**: Added multi-factor authentication for sign-in.
+ - **Rodin DCC Bridge (Blender Add-on)**: Added support for low-poly models in the Blender add-on.
+
 **2026-11-29**
  - **Seedream Models (Image Generation)**: Added support for Seedream 5.5 and Seedream 5.0 Flash.
  - **Gen-1.5 Retirement**: Added a farewell page and a retirement notice for Gen-1.5.
