@@ -1,5 +1,9 @@
 # **What's New**
 
+**2026-12-13**
+ - **Rodin Rebuild**: Added support for rebuilding models from editable shapes that can be resized, recolored, and animated.
+ - **Triangle Count Limit**: Increased the limit to 5 million triangles for Max and Extreme-High. Accounts without access to higher triangle counts are limited to 2 million.
+
 **2026-12-04**
  - **Social Sign-In**: Added support for signing in with Twitter, Discord, and Facebook.
  - **Multi-Factor Authentication (MFA)**: Added multi-factor authentication for sign-in.
