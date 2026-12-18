@@ -1,5 +1,10 @@
 # **What's New**
 
+**2026-12-18**
+ - **Christmas Promo**: Launched the Christmas promotion.
+ - **Hair & Fur Generation**: Added support for generating hair and fur on 3D models.
+ - **GPT-6.3 Astra (Rodin Rebuild)**: Added support for GPT-6.3 Astra in Rodin Rebuild.
+
 **2026-12-13**
  - **Rodin Rebuild**: Added support for rebuilding models from editable shapes that can be resized, recolored, and animated.
  - **Triangle Count Limit**: Increased the limit to 5 million triangles for Max and Extreme-High. Accounts without access to higher triangle counts are limited to 2 million.
